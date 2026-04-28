@@ -1,4 +1,4 @@
-@MagicApi.Api_HostAddress = http://localhost:5151
+@MagicApi.Api_HostAddress = http://localhost:5263
 
 GET {{MagicApi.Api_HostAddress}}/weatherforecast/
 Accept: application/json

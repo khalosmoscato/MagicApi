@@ -1,4 +1,13 @@
 <Solution>
-  <Project Path="MagicApi.Api/MagicApi.Api.csproj" />
-  <Project Path="MagicApi.Tests/MagicApi.Tests.csproj" />
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/MagicApi.Api/MagicApi.Api.csproj" />
+    <Project Path="src/MagicApi.Core/MagicApi.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MagicApi.Tests/MagicApi.Tests.csproj" />
+  </Folder>
 </Solution>
