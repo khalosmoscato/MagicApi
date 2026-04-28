@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MagicApi.Api/MagicApi.Api.csproj" />
+  <Project Path="MagicApi.Tests/MagicApi.Tests.csproj" />
+</Solution>
